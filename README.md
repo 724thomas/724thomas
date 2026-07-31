@@ -83,11 +83,11 @@
 
 ### Articles
 <!--   <li><a href="__URL__">__제목__</a></li> -->
-<ul>
+  <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/6.-computer-exist-with-zero-i-o">(26.07.31) [컴퓨터 밑바닥의 비밀] 6. 입출력이 없는 컴퓨터가 있을까?</a></li>
+  <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/5.-cache">(26.07.20) [컴퓨터 밑바닥의 비밀] 5. 작은 것으로 큰 성과 이루기, 캐시</a></li>
   <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/3.-lower-level-memory">(26.06.29) [컴퓨터 밑바닥의 비밀] 4. 트랜지스터에서 CPU로, 이보다 더 중요한 것은 없다 </a></li>
   <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/3.-lower-level-memory">(26.06.19) [컴퓨터 밑바닥의 비밀] 3. 저수준 계층? 메모리라는 사물함에서부터 시작해 보자 </a></li>
-  <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/2.-how-does-a-program-work">(26.05.30) [컴퓨터 밑바닥의 비밀] 2. 프로그램이 실행되었지만, 뭐가 뭔지 하나도 모르겠다</a></li>
-  <li><a href="https://wonjoon.gitbook.io/joons-til/reviews/aws-summit-2026#ind303-lg-u-ai">(26.05.26) [AWS Seoul summit26] 삼성전자:AIOps, Anthropic:에이전트의 진화, LGU+:AI기반 마이그레이션 강연 회고</a></li>
+
 
 
 <details>
@@ -96,6 +96,8 @@
 <ul>
   
 </ul>
+  <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/2.-how-does-a-program-work">(26.05.30) [컴퓨터 밑바닥의 비밀] 2. 프로그램이 실행되었지만, 뭐가 뭔지 하나도 모르겠다</a></li>
+  <li><a href="https://wonjoon.gitbook.io/joons-til/reviews/aws-summit-2026#ind303-lg-u-ai">(26.05.26) [AWS Seoul summit26] 삼성전자:AIOps, Anthropic:에이전트의 진화, LGU+:AI기반 마이그레이션 강연 회고</a></li>
   <li><a href="https://wonjoon.gitbook.io/joons-til/books/the-secret-of-the-underlying-computer/1.-inventing-program-language">(26.05.23) [컴퓨터 밑바닥의 비밀] 1. 여러분이 프로그래밍 언어를 발명한다면?</a></li>
   <li><a href="https://wonjoon.gitbook.io/joons-til/c/.exe-part1">(26.05.16).exe 부터 프로그램 실행까지 part1</a></li>
   <li><a href="https://wonjoon.gitbook.io/joons-til/c/undefined">(26.05.07) C 메모리 레이아웃 기초 </a></li>
