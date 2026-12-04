@@ -52,11 +52,11 @@
     - AI-Assisted Frontend Development: Typescript
     - Cloud Infrastructure & Deployment: AWS
 - <b>ENKI WhiteHat</b> - Full-stack Developer / OFFen Team<i>(2026.03 ~ 2026.12)</i>
-    - Backend: Python
+    - Backend Development: Python
     - AI-Assisted Frontend: Svelte
     - Field Engineering: On-Premises Deployment & Maintenance
 - <b>Trustay (Yanolja Group)</b> - Backend Engineer / Nockplace Team<i>(2025.09 ~ 2026.01)</i>
-    - Backend: Kotlin
+    - Backend Development: Kotlin
     - [Outbox 기반 생성 큐 도입: 대량 알림 생성 시 발생한 DB CPU 스파이크 상황 해결](https://wonjoon.gitbook.io/joons-til/trustay/documentation/redesigning-bulk-notification-processing-for-stability)
     - [중단된 작업 자동 감지 및 복구 흐름 설계로 운영 관리 포인트 제거](https://wonjoon.gitbook.io/joons-til/trustay/documentation/resolving-the-reprocessing-problem)
     - [강제 중단 메커니즘 도입으로 운영 중 안전한 중단 지점 확보](https://wonjoon.gitbook.io/joons-til/trustay/documentation/designing-a-safe-abort-mechanism-for-long-running-bulk-jobs)
@@ -66,12 +66,12 @@
     - [도메인 정합성 확보: 알림 수신 주체를 유저/채널 -> 채널 기준으로 통일하여 알림 주체 혼란 제거](https://wonjoon.gitbook.io/joons-til/trustay/documentation/eliminating-domain-confusion-in-a-notification-system)
 
 - Graphic - [Backend Engineer Intern](https://wonjoon.gitbook.io/joons-til/reviews/graphic-intern-review) <i>(2024.01 ~ 2024.05)</i>
-    - Backend: Java
+    - Backend Development: Java
     - [조회 성능 개선 과정: 쿼리 분석과 Materialized View](https://wonjoon.gitbook.io/joons-til/database/enhancing-query-performance-and-stability-user-list)
     - [알림시스템 개선 과정: 제3 서비스 문제 발생시 신뢰도 영향 최소화](https://wonjoon.gitbook.io/joons-til/database/ensuring-data-consistency-atomicity-and-ux-optimization-feat.firebase)
     - [데이터 마이그레이션 프로세스 설계: 서버 로그 아카이빙 파이프라인](https://wonjoon.gitbook.io/joons-til/aws/server-log-archive-pipeline)
 - KakaoBrain (Kakao Group) - [Backend Engineer Intern](https://wonjoon.gitbook.io/joons-til/reviews/kakao-brain-pathfinder-review) <i>(2023.06 ~ 2023.08)</i>
-    - Backend: Java, Python
+    - Backend Development: Java, Python
     - [LLM 기반 서술형 문제 첨삭 서비스 백엔드 개발. 사내 쇼케이스 발표영상](https://www.youtube.com/watch?v=tfrKPQ9cBIY&ab_channel=JoonC%28joon%29)
 
 
