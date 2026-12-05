@@ -55,7 +55,7 @@
     - Backend Development: Python
     - AI-Assisted Frontend: Svelte
     - Field Engineering: On-Premises Deployment & Maintenance
-- <b>Trustay (Yanolja Group)</b> - Backend Engineer / Nockplace Team<i>(2025.09 ~ 2026.01)</i>
+- Trustay (Yanolja Group) - Backend Engineer / Nockplace Team<i>(2025.09 ~ 2026.01)</i>
     - Backend Development: Kotlin
     - [Outbox 기반 생성 큐 도입: 대량 알림 생성 시 발생한 DB CPU 스파이크 상황 해결](https://wonjoon.gitbook.io/joons-til/trustay/documentation/redesigning-bulk-notification-processing-for-stability)
     - [중단된 작업 자동 감지 및 복구 흐름 설계로 운영 관리 포인트 제거](https://wonjoon.gitbook.io/joons-til/trustay/documentation/resolving-the-reprocessing-problem)
